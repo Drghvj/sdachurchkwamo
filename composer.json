@@ -1,0 +1,21 @@
+{
+    "name": "ministryhub/website",
+    "description": "Ministry Hub - Community Website",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/Helpers/helpers.php"
+        ]
+    },
+    "require": {
+        "php": ">=7.4"
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "App\\Helpers\\SetupHelper::createUploadDirs"
+        ]
+    }
+}
